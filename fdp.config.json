@@ -4,7 +4,7 @@
   "repository": "Germplasm-NET/germplasm-net-map-layers",
   "branch": "main",
   "siteUrl": "https://germplasm-net.github.io/germplasm-net-map-layers/",
-  "baseIri": "https://raw.githubusercontent.com/Germplasm-NET/germplasm-net-map-layers/main/fdp/",
+  "baseIri": "https://germplasm-net.github.io/germplasm-net-map-layers/fdp/",
   "indexFolder": "index",
   "headline": "Maps for *germplasm* gap and loss analyses",
   "description": "DCAT records of the maps that the Germplasm.NET MCP tools place points in: administrative units, protected sites, vegetation series, provenance regions, climate. Every record points at the publisher's own file or service.",
