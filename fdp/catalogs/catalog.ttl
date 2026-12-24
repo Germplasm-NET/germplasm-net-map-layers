@@ -83,8 +83,8 @@ this:miteco-agua-wms a dcat:DataService ;
     dct:language <http://id.loc.gov/vocabulary/iso639-1/es> ;
     dcat:theme inspire:mf ;
     dct:publisher <http://datos.gob.es/recurso/sector-publico/org/Organismo/E05068001> ;
+    # Licence as stated in the service's own GetCapabilities (Fees), checked 2026-12-24.
     dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
-    skos:editorialNote "Stop-gap by Germplasm.NET (2026-12-24): the publisher's own record states no licence, so CC BY 4.0 is assumed, as MITECO declares for its Natura 2000 and precipitation layers. To be replaced by the publisher's own statement."@en ;
     dct:title "MITECO WMS: precipitación media anual"@es ;
     dct:description "OGC Web Map Service of MITECO for the evaluation of water resources."@en ;
     dcat:endpointURL <https://gis.miteco.gob.es/geoserver/agua/rechid_precipitacion/wms> ;
