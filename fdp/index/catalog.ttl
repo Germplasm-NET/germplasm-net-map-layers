@@ -35,9 +35,13 @@
     dcat:landingPage <https://germplasm-net.github.io/germplasm-net-map-layers/> ;
     dcat:contactPoint [ a vcard:Agent ; vcard:url <https://github.com/wilkinsonlab/germplasm.net> ] ;
     dcat:keyword "Germplasm", "map layers", "gap analysis" ;
+    # The INSPIRE themes of the layers listed here (FAIR Champion requires dcat:theme).
+    dcat:theme <http://inspire.ec.europa.eu/theme/au>, <http://inspire.ec.europa.eu/theme/br>,
+        <http://inspire.ec.europa.eu/theme/mf>, <http://inspire.ec.europa.eu/theme/ps> ;
     ejp:vpConnection ejp:VPDiscoverable ;
     pim:persistencePolicy <https://github.com/Germplasm-NET/germplasm-net-map-layers/blob/main/PERSISTENCE.md> ;
-    dcterms:modified "2026-12-21"^^xsd:date ;
+    dcterms:issued "2026-12-24"^^xsd:date ;
+    dcterms:modified "2026-12-24"^^xsd:date ;
     dcterms:hasPart <https://germplasm-net.github.io/germplasm-net-map-layers/fdp/index/contributors.ttl> ;
     # The catalog documents themselves, for clients that follow LDP containment.
     ldp:contains
