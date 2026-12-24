@@ -16,4 +16,6 @@ Each catalog describes one resource and every way to obtain it: portals, APIs, S
 - **Deploys:** GitHub Pages deploys on every push to `main`. The FAIR assessment runs weekly and after deploys; the results are on the site under *FAIR tests*.
 - **IRIs:** all IRIs start with `https://raw.githubusercontent.com/Germplasm-NET/germplasm-net-map-layers/main/fdp/`. For persistent identifiers, register a w3id and run `scripts/set-base.sh https://w3id.org/<your-id>/`.
 - **More ecosystems:** see the others, or start another one, at <https://fdp.semscape.org/ecosystems/>.
-- **Engine:** the engine (scripts, viewer and workflows, listed in [`.fdp-engine`](.fdp-engine)) comes from the [FDP ecosystem template](https://github.com/LeanFDP/fdp-ecosystem-template). Get improvements with *Actions → Update engine*, or run `scripts/update-engine.sh`.
+- **Engine:** the engine (scripts, viewer and workflows, listed in [`.fdp-engine`](.fdp-engine)) comes from the [FDP ecosystem template](https://github.com/LeanFDP/fdp-ecosystem-template), created by
+  Andra Waagmeester. The template's authors are credited for the engine; the records in `fdp/` are published
+  by this FDP's maintainers, and `fdp/index/contributors.ttl` lists only those who worked on them. Get improvements with *Actions → Update engine*, or run `scripts/update-engine.sh`.

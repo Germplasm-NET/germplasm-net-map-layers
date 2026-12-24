@@ -16,25 +16,10 @@
     dcterms:isPartOf <https://germplasm-net.github.io/germplasm-net-map-layers/fdp/index/catalog.ttl#fdp> .
 
 <https://germplasm-net.github.io/germplasm-net-map-layers/fdp/index/catalog.ttl#fdp>
-    dcterms:contributor :contributor-andrawaag , :contributor-markwilkinson .
+    dcterms:contributor :contributor-markwilkinson .
 
 <https://germplasm-net.github.io/germplasm-net-map-layers/fdp/catalogs/catalog.ttl#catalog>
     dcterms:creator :contributor-markwilkinson .
-
-<https://germplasm-net.github.io/germplasm-net-map-layers/fdp/wikidata-fdp/catalog.ttl#catalog>
-    dcterms:creator :contributor-andrawaag ;
-    dcterms:contributor :contributor-markwilkinson .
-
-:contributor-andrawaag
-    a foaf:Person, prov:Agent ;
-    foaf:name "Andra Waagmeester" ;
-    foaf:nick "andrawaag" ;
-    foaf:account <https://github.com/andrawaag> ;
-    owl:sameAs <http://www.wikidata.org/entity/Q19845625> ;
-    owl:sameAs <https://orcid.org/0000-0001-9773-4008> ;
-    foaf:depiction <https://avatars.githubusercontent.com/u/770306?v=4> .
-
-<https://github.com/andrawaag> a foaf:OnlineAccount ; foaf:accountServiceHomepage <https://github.com> ; foaf:accountName "andrawaag" .
 
 :contributor-markwilkinson
     a foaf:Person, prov:Agent ;
