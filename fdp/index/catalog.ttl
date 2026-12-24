@@ -11,7 +11,9 @@
 @prefix ejp:     <https://w3id.org/ejp-rd/vocabulary#> .
 @prefix :        <https://raw.githubusercontent.com/Germplasm-NET/germplasm-net-map-layers/main/fdp/index/catalog.ttl#> .
 
-# The FAIR Data Point of one FLAIR-GG germplasm bank. Replace every XXX.
+# The FAIR Data Point of the Germplasm.NET map layers: maps that germplasm gap and loss analyses can
+# place points in, each record pointing at the publisher's own file or service. Built from the
+# FLAIR-GG FDP ecosystem template; the layer records are in ../catalogs/catalog.ttl.
 #
 # FLAIR-GG additions to the Lean FDP template, so the FLAIR-GG FDP Index and Virtual Platform (VP)
 # see this FDP as they saw the bank's old reference-implementation FDP:
@@ -22,8 +24,8 @@
 # This FDP is a hash IRI in this document, like every catalog, so it dereferences to this Turtle.
 :fdp
     a fdp:MetadataService, fdp:FAIRDataPoint, r3d:Repository ;
-    dcterms:title "Germplasm Net Map Layers: XXX full name of the germplasm bank"@en ;
-    dcterms:description "XXX What the bank is, who runs it and what it conserves."@en ;
+    dcterms:title "Germplasm.NET map layers"@en ;
+    dcterms:description "DCAT records of the maps that the Germplasm.NET MCP tools can place collecting sites and wild occurrences in (administrative units, protected sites, vegetation series, provenance regions, climate), for germplasm gap and loss analyses. Every record points at the publisher's own file or service; nothing is copied."@en ;
     dcterms:publisher :publisher-curator ;
     # Both addresses identify this FDP: the canonical IRI and the website that serves it (with text/turtle).
     dcterms:identifier "https://raw.githubusercontent.com/Germplasm-NET/germplasm-net-map-layers/main/fdp/index/catalog.ttl#fdp" ,
@@ -31,8 +33,8 @@
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcat:landingPage <https://germplasm-net.github.io/germplasm-net-map-layers/> ;
-    dcat:contactPoint [ a vcard:Agent ; vcard:url <https://example.org/XXX-contact-page> ] ;
-    dcat:keyword "Germplasm" ;
+    dcat:contactPoint [ a vcard:Agent ; vcard:url <https://github.com/wilkinsonlab/germplasm.net> ] ;
+    dcat:keyword "Germplasm", "map layers", "gap analysis" ;
     ejp:vpConnection ejp:VPDiscoverable ;
     pim:persistencePolicy <https://github.com/Germplasm-NET/germplasm-net-map-layers/blob/main/PERSISTENCE.md> ;
     dcterms:modified "2026-12-21"^^xsd:date ;

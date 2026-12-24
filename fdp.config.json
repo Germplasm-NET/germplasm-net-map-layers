@@ -1,24 +1,24 @@
 {
   "$comment": "The one file that makes this FDP ecosystem yours. Engine code (scripts/, site/, workflows) reads everything instance-specific from here. In a copy made with 'Use this template', the first deploy fills in repository, siteUrl and baseIri.",
-  "name": "Germplasm Net Map Layers",
+  "name": "Germplasm.NET map layers",
   "repository": "Germplasm-NET/germplasm-net-map-layers",
   "branch": "main",
   "siteUrl": "https://germplasm-net.github.io/germplasm-net-map-layers/",
   "baseIri": "https://raw.githubusercontent.com/Germplasm-NET/germplasm-net-map-layers/main/fdp/",
   "indexFolder": "index",
-  "headline": "Every way to get the *germplasm* data of this bank",
-  "description": "The FAIR Data Point of a FLAIR-GG germplasm bank: its collections, and every way to query them (SPARQL endpoint and REST lookups), as found by the FLAIR-GG FDP Index and Virtual Platform.",
+  "headline": "Maps for *germplasm* gap and loss analyses",
+  "description": "DCAT records of the maps that the Germplasm.NET MCP tools place points in: administrative units, protected sites, vegetation series, provenance regions, climate. Every record points at the publisher's own file or service.",
   "keywords": [
     "FAIR Data Point",
-    "FLAIR-GG",
-    "germplasm",
-    "DCAT",
-    "SPARQL"
+    "Germplasm.NET",
+    "map layers",
+    "gap analysis",
+    "DCAT"
   ],
   "maintainer": {
-    "name": "",
+    "name": "Mark Wilkinson",
     "github": "markwilkinson",
-    "orcid": ""
+    "orcid": "0000-0001-6960-357X"
   },
   "orcidForm": {
     "$comment": "Optional: the ORCID sign-in form in worker/ (see worker/README.md). url = the deployed worker; account = the GitHub account whose token the worker uses, so contributors.py credits the ORCID iD instead.",
